@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "libraries": []
+  },
+  "dataStudio": {
+    "name": "Airtable Connector",
+    "logoUrl": "https://raw.githubusercontent.com/databytoufik/looker-studio-airtable-connector/main/logo.png",
+    "company": "Data by Toufik",
+    "companyUrl": "https://databytoufik.com/?utm_source=looker-studio&utm_medium=connector&utm_campaign=airtable-connector",
+    "addonUrl": "https://github.com/databytoufik/looker-studio-airtable-connector",
+    "supportUrl": "https://github.com/databytoufik/looker-studio-airtable-connector/issues",
+    "description": "Free, open-source connector to visualize your Airtable data in Looker Studio. No middleware, no monthly fees.",
+    "sources": ["airtable"]
+  },
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/script.external_request"
+  ],
+  "timeZone": "America/New_York",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8"
+}
